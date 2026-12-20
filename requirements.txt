@@ -1,0 +1,3 @@
+# Optional copper comparison, in an isolated Python environment
+numpy>=1.23,<3
+shapely>=2.1,<3
